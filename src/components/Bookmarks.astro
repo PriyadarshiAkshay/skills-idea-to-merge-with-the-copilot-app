@@ -1,6 +1,3 @@
----
-import { formatBookmark, generateSlug, loadBookmarks, normalizeUrl } from '../lib/bookmarks';
----
 <form id="add-bookmark">
   <div class="field">
     <label for="url">Link to save</label>
@@ -32,6 +29,8 @@ import { formatBookmark, generateSlug, loadBookmarks, normalizeUrl } from '../li
 </ul>
 
 <script>
+  import { formatBookmark, generateSlug, loadBookmarks, normalizeUrl } from '../lib/bookmarks';
+
   const storageKey = 'mona-bookmarks';
   const form = document.getElementById('add-bookmark');
   const urlInput = document.getElementById('url');
